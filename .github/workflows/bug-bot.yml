@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: bug-bot
+  group: issue-budget
   cancel-in-progress: false
 
 permissions:
